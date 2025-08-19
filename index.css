@@ -1,0 +1,89 @@
+.container{
+    background-image: url('https://assets.ccbp.in/frontend/react-js/congrats-card-bg.png');
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.heading{
+    color:  #0f172a;
+    font-family: "Roboto";
+    font-size: 30px;
+    text-align: center;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.mini-container{
+    background-color: #cffafe;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    margin: 15px;
+    align-items: center;
+}
+.name{
+    color:  #1e293b;
+    font-family: "Roboto";
+    font-size: 20px;
+    text-align: center;
+}
+.description{
+    color:  #1e293b;
+    font-family: "Roboto";
+    font-size: 10px;
+    text-align: center;
+}
+
+.image-1{
+    height: 145px;
+    width: 145px;
+}
+.image-2{
+    height: 145px;
+    width: 145px;
+}
+@media screen and (min-width: 768px) {
+
+    .container {
+        width: 100vw;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .mini-container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        margin: 25px;
+        
+    }
+
+    .image-1{
+    height: 205px;
+    width: 205px;
+    margin-top: 20px;
+}
+    .heading {
+        font-size: 34px;
+        
+    }
+    .name {
+        font-size: 29px;
+        margin-top: 20px;
+    }
+    .description {
+        margin-top: 20px;
+        font-size: 29px;
+    }
+}
